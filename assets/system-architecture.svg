@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 236" width="860" height="236" role="img" aria-label="Flagship systems architecture — Enterprise AI Assistant and Clover MCP Server">
+  <defs>
+    <linearGradient id="panelBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#17191d"/>
+      <stop offset="100%" stop-color="#111316"/>
+    </linearGradient>
+    <linearGradient id="guardFill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#18231d"/>
+      <stop offset="100%" stop-color="#141c18"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace;
+    }
+  </style>
+
+  <!-- ==================== LEFT CARD: ENTERPRISE AI ==================== -->
+  <rect x="1" y="1" width="420" height="234" rx="8" fill="url(#panelBg)" stroke="#282b32" stroke-width="1.2"/>
+  <path d="M1 9 C1 4.58 4.58 1 9 1 H413 C417.42 1 421 4.58 421 9 V32 H1 Z" fill="#1e2024"/>
+  <line x1="1" y1="32" x2="421" y2="32" stroke="#282b32" stroke-width="1"/>
+  <text x="16" y="20.5" class="mono" font-size="10.5" fill="#959ba6" letter-spacing="0.7">01 · ENTERPRISE AI ASSISTANT</text>
+  <text x="405" y="20.5" text-anchor="end" class="mono" font-size="10" fill="#7ea38d">~500 USERS</text>
+
+  <!-- Node 1 -->
+  <rect x="16" y="46" width="388" height="38" rx="4" fill="#101113" stroke="#282b32" stroke-width="1"/>
+  <text x="28" y="61" class="mono" font-size="9.5" fill="#737985">01 UI</text>
+  <text x="84" y="61" class="mono" font-size="11.5" fill="#eceef2" font-weight="600">Next.js · Business Users</text>
+  <text x="84" y="76" class="mono" font-size="10" fill="#959ba6">Plain-language Q&amp;A aligned via UAT</text>
+
+  <!-- Animated Connector 1 -> 2 -->
+  <line x1="48" y1="84" x2="48" y2="100" stroke="#3a3f49" stroke-width="1.2" stroke-dasharray="2.5 2.5"/>
+  <circle cx="48" cy="85" r="2.8" fill="#7ea38d">
+    <animate attributeName="cy" values="85;99" dur="1.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;0" dur="1.4s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Node 2 (Guard) -->
+  <rect x="16" y="100" width="388" height="40" rx="4" fill="url(#guardFill)" stroke="#32493c" stroke-width="1.2"/>
+  <text x="28" y="116" class="mono" font-size="9.5" fill="#97baa5" font-weight="600">02 GUARD</text>
+  <text x="84" y="116" class="mono" font-size="11.5" fill="#eceef2" font-weight="600">FastAPI · Governed Semantic Layer</text>
+  <text x="84" y="131" class="mono" font-size="10" fill="#97baa5">Azure OpenAI · RBAC · verified read-only SQL</text>
+
+  <!-- Animated Connector 2 -> 3 -->
+  <line x1="48" y1="140" x2="48" y2="156" stroke="#3a3f49" stroke-width="1.2" stroke-dasharray="2.5 2.5"/>
+  <circle cx="48" cy="141" r="2.8" fill="#7ea38d">
+    <animate attributeName="cy" values="141;155" dur="1.4s" begin="0.7s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;0" dur="1.4s" begin="0.7s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Node 3 -->
+  <rect x="16" y="156" width="388" height="38" rx="4" fill="#101113" stroke="#282b32" stroke-width="1"/>
+  <text x="28" y="171" class="mono" font-size="9.5" fill="#737985">03 DATA</text>
+  <text x="84" y="171" class="mono" font-size="11.5" fill="#eceef2" font-weight="600">Snowflake · Box-to-Snowflake Ingest</text>
+  <text x="84" y="186" class="mono" font-size="10" fill="#959ba6">Schema guards · ZIP extraction for CSV/XLSX</text>
+
+  <!-- Footer -->
+  <line x1="1" y1="206" x2="421" y2="206" stroke="#282b32" stroke-width="1"/>
+  <text x="16" y="224" class="mono" font-size="10.5" fill="#959ba6">~100h/month saved · bounded repair</text>
+  <text x="405" y="224" text-anchor="end" class="mono" font-size="10.5" fill="#7ea38d">mikeldiaz.eu →</text>
+
+  <!-- ==================== RIGHT CARD: CLOVER MCP ==================== -->
+  <rect x="439" y="1" width="420" height="234" rx="8" fill="url(#panelBg)" stroke="#282b32" stroke-width="1.2"/>
+  <path d="M439 9 C439 4.58 442.58 1 447 1 H851 C855.42 1 859 4.58 859 9 V32 H439 Z" fill="#1e2024"/>
+  <line x1="439" y1="32" x2="859" y2="32" stroke="#282b32" stroke-width="1"/>
+  <text x="454" y="20.5" class="mono" font-size="10.5" fill="#959ba6" letter-spacing="0.7">02 · CLOVER MCP SERVER (OSS)</text>
+  <text x="843" y="20.5" text-anchor="end" class="mono" font-size="10" fill="#d4846a">PYPI · MIT</text>
+
+  <!-- Node 1 -->
+  <rect x="454" y="46" width="388" height="38" rx="4" fill="#101113" stroke="#282b32" stroke-width="1"/>
+  <text x="466" y="61" class="mono" font-size="9.5" fill="#737985">01 MCP</text>
+  <text x="522" y="61" class="mono" font-size="11.5" fill="#eceef2" font-weight="600">AI Assistant · MCP Client</text>
+  <text x="522" y="76" class="mono" font-size="10" fill="#959ba6">Local stdio or hosted HTTP transport</text>
+
+  <!-- Animated Connector 1 -> 2 -->
+  <line x1="486" y1="84" x2="486" y2="100" stroke="#3a3f49" stroke-width="1.2" stroke-dasharray="2.5 2.5"/>
+  <circle cx="486" cy="85" r="2.8" fill="#d4846a">
+    <animate attributeName="cy" values="85;99" dur="1.4s" begin="0.35s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;0" dur="1.4s" begin="0.35s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Node 2 (Guard) -->
+  <rect x="454" y="100" width="388" height="40" rx="4" fill="url(#guardFill)" stroke="#32493c" stroke-width="1.2"/>
+  <text x="466" y="116" class="mono" font-size="9.5" fill="#97baa5" font-weight="600">02 AUTH</text>
+  <text x="522" y="116" class="mono" font-size="11.5" fill="#eceef2" font-weight="600">FastMCP · OAuth 2.1 &amp; Write Guards</text>
+  <text x="522" y="131" class="mono" font-size="10" fill="#97baa5">Deterministic net sales · fresh-read + dry-run</text>
+
+  <!-- Animated Connector 2 -> 3 -->
+  <line x1="486" y1="140" x2="486" y2="156" stroke="#3a3f49" stroke-width="1.2" stroke-dasharray="2.5 2.5"/>
+  <circle cx="486" cy="141" r="2.8" fill="#d4846a">
+    <animate attributeName="cy" values="141;155" dur="1.4s" begin="1.05s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;0" dur="1.4s" begin="1.05s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Node 3 -->
+  <rect x="454" y="156" width="388" height="38" rx="4" fill="#101113" stroke="#282b32" stroke-width="1"/>
+  <text x="466" y="171" class="mono" font-size="9.5" fill="#737985">03 POS</text>
+  <text x="522" y="171" class="mono" font-size="11.5" fill="#eceef2" font-weight="600">Clover REST API</text>
+  <text x="522" y="186" class="mono" font-size="10" fill="#959ba6">Merchant-isolated inventory &amp; payments</text>
+
+  <!-- Footer -->
+  <line x1="439" y1="206" x2="859" y2="206" stroke="#282b32" stroke-width="1"/>
+  <text x="454" y="224" class="mono" font-size="10.5" fill="#959ba6">56 tools · 399 tests · live demo</text>
+  <text x="843" y="224" text-anchor="end" class="mono" font-size="10.5" fill="#d4846a">uvx clover-mcp →</text>
+</svg>

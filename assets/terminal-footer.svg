@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 36" width="860" height="36" role="img" aria-label="Terminal status bar footer">
+  <defs>
+    <clipPath id="footerClip">
+      <rect x="1.5" y="1.5" width="857" height="33" rx="5.5"/>
+    </clipPath>
+  </defs>
+  <style>
+    .mono {
+      font-family: ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace;
+    }
+    .blink {
+      animation: blink 1.1s steps(1, end) infinite;
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+  </style>
+  <rect x="1" y="1" width="858" height="34" rx="6" fill="#141619"/>
+  <g clip-path="url(#footerClip)">
+    <rect x="0" y="0" width="114" height="36" fill="#18231d"/>
+    <line x1="114" y1="0" x2="114" y2="36" stroke="#32493c" stroke-width="1"/>
+    <text x="58" y="22" text-anchor="middle" class="mono" font-size="10.5" fill="#97baa5" font-weight="600">MIKEL DIAZ</text>
+    <text x="130" y="22" class="mono" font-size="10.5" fill="#959ba6">Spanish (native) · English (fluent) · Belgium (Remote) · mikeldiaz.eu</text>
+    <text x="824" y="22" text-anchor="end" class="mono" font-size="10.5" fill="#7ea38d">EOF</text>
+    <rect class="blink" x="832" y="12" width="7" height="12" rx="1" fill="#7ea38d"/>
+  </g>
+  <rect x="1" y="1" width="858" height="34" rx="6" fill="none" stroke="#282b32" stroke-width="1"/>
+</svg>
